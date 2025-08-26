@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+
+h1 {
+    text-align: center;
+    color: #ee0000;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+h2 {
+    color: #240eb5;
+    text-decoration: underline;
+}
+
+
+blockquote {
+    border-left: 5px solid #006080;
+    margin: 20px 0;
+    padding: 10px;
+    font-style: italic;
+    background: #fff;
+    color: #555;
+}
+
+
+a {
+    color: #4682b4;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+ul {
+    list-style-type: square;
+    padding-left: 20px;
+}
